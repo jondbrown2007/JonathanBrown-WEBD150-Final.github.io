@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en" id="home">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Donate | BlueSpring Aid</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrapper">
+    <!--Navigation-->
+        <header class="site-header">
+        <div class="header-logo">
+            <img src="Images/logo.svg" alt="BlueSpring Aid" />
+        </div>
+        <nav class="header-nav">
+            <a href="index.html"    class="nav-btn">Home</a>
+            <a href="about.html"    class="nav-btn">About</a>
+            <a href="projects.html" class="nav-btn">Projects</a>
+            <a href="donate.html"   class="nav-btn">Donate</a>
+            <a href="cta.html"  class="nav-btn nav-cta">Join Us</a>
+        </nav>
+        </header>
+
+        <!-- HERO SPLIT -->
+        <section class="donate-hero">
+            <div class="donate-hero-image">
+                <img src="Images/larm-rmah-AEaTUnvneik-unsplash.jpg" alt="Children smiling">
+            </div>
+            <div class="donate-hero-text">
+                <h2>Your Donation Changes Lives</h2>
+                <p class="donate-highlight">$40 provides one person with clean water for an entire year</p>
+                <p>100% of your donation goes directly to water projects</p>
+            </div>
+        </section>
+
+        <!-- DONATE FORM -->
+        <section class="donate-form-section">
+            <div class="donate-form-label">
+                <h2>Choose your impact</h2>
+            </div>
+            <div class="donate-form-wrap">
+
+                <!-- Frequency toggle -->
+                <div class="donate-toggle">
+                    <button class="toggle-btn" type="button" id="toggle" onclick="this.classList.toggle('active')">One-Time</button>
+                    <button class="toggle-btn" type="button" id="toggle" onclick="this.classList.toggle('active')">Monthly</button>
+                </div>
+
+                <!-- Amount selector -->
+                <div class="donate-amounts">
+                    <button class="amount-btn" type="button" id="toggle" onclick="this.classList.toggle('active')">$20</button>
+                    <button class="amount-btn" type="button" id="toggle" onclick="this.classList.toggle('active')">$40</button>
+                    <button class="amount-btn" type="button" id="toggle" onclick="this.classList.toggle('active')">$60</button>
+                    <button class="amount-btn" type="button" id="toggle" onclick="this.classList.toggle('active')">$100</button>
+                </div>
+
+                <!-- Form fields -->
+                <div class="donate-fields">
+                    <div class="field-row">
+                        <div class="field-group">
+                            <label>First Name:</label>
+                            <input type="text" placeholder="Enter">
+                        </div>
+                        <div class="field-group">
+                            <label>Last Name:</label>
+                            <input type="text" placeholder="Enter">
+                        </div>
+                    </div>
+                    <div class="field-row">
+                        <div class="field-group">
+                            <label>Phone:</label>
+                            <input type="tel" placeholder="Enter">
+                        </div>
+                        <div class="field-group">
+                            <label>Email:</label>
+                            <input type="email" placeholder="Enter">
+                        </div>
+                    </div>
+                    <div class="field-group">
+                        <label>Credit Card Number:</label>
+                        <input type="text" placeholder="Enter">
+                    </div>
+                    <div class="field-group">
+                        <label>Billing Address:</label>
+                        <input type="text" placeholder="Line 1">
+                    </div>
+                    <div class="field-group">
+                        <input type="text" placeholder="Line 2">
+                    </div>
+                </div>
+
+                <a href="index.html" class="btn-checkout">Go to checkout</a>
+            </div>
+        </section>
+
+        <!-- OTHER WAYS -->
+        <section class="other-ways">
+            <div class="other-ways-label">
+                <h2>Other ways you can help</h2>
+            </div>
+            <div class="other-ways-cards">
+                <div class="other-card">
+                    <p>Volunteer</p>
+                </div>
+                <div class="other-card other-card-image">
+                    <video autoplay muted playsinline loop>
+                    <source src="Images/15661915_1080_1920_30fps.mp4" type="video/mp4">
+                    </video>
+                    
+                </div>
+                <div class="other-card">
+                    <p>Fund-raise</p>
+                </div>
+            </div>
+        </section>
+
+
+        <footer class="site-footer">
+        <div class="footer-logo">
+            <img src="Images/Logo-BW.svg" alt="BlueSpring Aid" />
+        </div>
+
+        <div class="footer-center">
+            <nav class="footer-nav">
+            <a href="index.html"    class="foot-btn">Home</a>
+            <a href="about.html"    class="foot-btn">About</a>
+            <a href="projects.html" class="foot-btn">Projects</a>
+            <a href="donate.html"   class="foot-btn">Donate</a>
+            <a href="cta.html"  class="foot-btn">Contact</a>
+            </nav>
+            <p class="footer-copy">Copyright &copy; 2026, Jonathan Brown</p>
+        </div>
+
+        <div class="footer-social">
+            <a href="#"><img src="Images/instagram.svg" alt="Instagram" /></a>
+            <a href="#"><img src="Images/tiktok.svg" alt="TikTok" /></a>
+        </div>
+        </footer>
+    </div>
+</body>
+</html>
